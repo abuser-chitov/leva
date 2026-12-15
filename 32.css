@@ -1,0 +1,66 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500&display=swap");
+body {
+    font-family: "Manrope", sans-serif;
+    color: #f5f2fa;
+    background: #0e0d12;
+    font-size: 30px;
+}
+
+header {
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    padding: 10px;
+    background: rgba(25, 23, 29, 0.78);
+    color: #918d99;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.press, .kod{
+    background-color:#d2b3ff;
+    color: #1c1425;
+}
+
+.belain {
+    color: white;
+    text-decoration: none;
+}
+
+.kod {
+    text-decoration: none;
+    border: #d2b3ff;
+    border-radius: 10px;
+    background: #201a29;
+    color: #cba7ff;
+}
+
+.gray {
+    color: #918d99;
+    border: #918d99 6px solid;
+    border-radius: 10px;
+    background-color: #151319;
+}
+
+section h1 {
+    font-size: 80px;
+    font-weight: 800;
+}
+
+h1 span {
+    color: #cba7ff;
+}
+
+.cover {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cover img {
+    height: 50%;
+}
